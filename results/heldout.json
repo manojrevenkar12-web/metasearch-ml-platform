@@ -1,0 +1,2420 @@
+{
+ "comparisons": {
+  "minus_canary_vs_platform": {
+   "ci95": [
+    -16.1,
+    18.7
+   ],
+   "diff_per_1k": -0.5
+  },
+  "minus_drift_retrain_vs_platform": {
+   "ci95": [
+    71.4,
+    145.6
+   ],
+   "diff_per_1k": 107.1
+  },
+  "minus_eval_gate_vs_platform": {
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "diff_per_1k": 0.0
+  },
+  "minus_freshness_slo_vs_platform": {
+   "ci95": [
+    -29.6,
+    -6.4
+   ],
+   "diff_per_1k": -16.3
+  },
+  "minus_pit_and_canary_vs_platform": {
+   "ci95": [
+    495.2,
+    1018.2
+   ],
+   "diff_per_1k": 730.9
+  },
+  "minus_pit_vs_platform": {
+   "ci95": [
+    -6.8,
+    8.3
+   ],
+   "diff_per_1k": 0.5
+  },
+  "minus_skew_check_vs_platform": {
+   "ci95": [
+    229.5,
+    431.4
+   ],
+   "diff_per_1k": 333.4
+  },
+  "minus_spot_vs_platform": {
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "diff_per_1k": 0.0
+  },
+  "monthly_retrain_vs_platform": {
+   "ci95": [
+    236.7,
+    420.7
+   ],
+   "diff_per_1k": 326.9
+  },
+  "platform_vs_team_owned": {
+   "ci95": [
+    897.5,
+    1498.8
+   ],
+   "diff_per_1k": 1172.0
+  }
+ },
+ "derived": {
+  "assistant_wrong_reduction_by_gate": 0.3043,
+  "broken_searches_reduction_by_skew_check": 0.8991,
+  "regret_reduction_vs_team_owned": 0.1484,
+  "training_cost_reduction_by_spot": 0.641,
+  "weeks": 26
+ },
+ "per_seed": {
+  "minus_canary": [
+   {
+    "advice_accuracy": 0.6943192778889481,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 1,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10826.95,
+    "design": "minus_canary",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.035236111111111114,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 837
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 851
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 6770.261851851852,
+    "regret_per_1k": 7021.078055555555,
+    "rejections": [],
+    "releases_rejected": 0,
+    "retrains": 25,
+    "saving_vs_always_buy_per_1k": 4615.816666666667,
+    "searches_served_broken": 1688,
+    "seed": 301,
+    "silent_detect_days_max": 1,
+    "training_cost": 166.94999999999996
+   },
+   {
+    "advice_accuracy": 0.697416921038991,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 0,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10826.95,
+    "design": "minus_canary",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.035388888888888886,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 897
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 867
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 6238.603333333333,
+    "regret_per_1k": 6242.45486111111,
+    "rejections": [],
+    "releases_rejected": 0,
+    "retrains": 25,
+    "saving_vs_always_buy_per_1k": 4317.482013888889,
+    "searches_served_broken": 1764,
+    "seed": 302,
+    "silent_detect_days_max": 1,
+    "training_cost": 166.94999999999996
+   },
+   {
+    "advice_accuracy": 0.6961542895017435,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 1,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10813.594,
+    "design": "minus_canary",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.036083333333333335,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 829
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 913
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 7128.262962962962,
+    "regret_per_1k": 6917.979375,
+    "rejections": [],
+    "releases_rejected": 0,
+    "retrains": 23,
+    "saving_vs_always_buy_per_1k": 4788.379097222222,
+    "searches_served_broken": 1742,
+    "seed": 303,
+    "silent_detect_days_max": 1,
+    "training_cost": 153.59399999999997
+   }
+  ],
+  "minus_drift_retrain": [
+   {
+    "advice_accuracy": 0.6897269049709918,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 1,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10813.594,
+    "design": "minus_drift_retrain",
+    "drift_alarms": 0,
+    "drift_detected_after_days": null,
+    "fallback_share": 0.035236111111111114,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 837
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 851
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 7163.820185185186,
+    "regret_per_1k": 7174.587430555554,
+    "rejections": [
+     {
+      "day": 118,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     }
+    ],
+    "releases_rejected": 1,
+    "retrains": 23,
+    "saving_vs_always_buy_per_1k": 4462.307291666666,
+    "searches_served_broken": 1688,
+    "seed": 301,
+    "silent_detect_days_max": 1,
+    "training_cost": 153.59399999999997
+   },
+   {
+    "advice_accuracy": 0.6936085353913494,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 0,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10813.594,
+    "design": "minus_drift_retrain",
+    "drift_alarms": 0,
+    "drift_detected_after_days": null,
+    "fallback_share": 0.035388888888888886,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 897
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 867
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 6556.691666666667,
+    "regret_per_1k": 6367.110416666666,
+    "rejections": [
+     {
+      "day": 118,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     }
+    ],
+    "releases_rejected": 1,
+    "retrains": 23,
+    "saving_vs_always_buy_per_1k": 4192.826458333333,
+    "searches_served_broken": 1764,
+    "seed": 302,
+    "silent_detect_days_max": 1,
+    "training_cost": 153.59399999999997
+   },
+   {
+    "advice_accuracy": 0.6946917956254863,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 1,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10813.594,
+    "design": "minus_drift_retrain",
+    "drift_alarms": 0,
+    "drift_detected_after_days": null,
+    "fallback_share": 0.036083333333333335,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 829
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 913
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 7239.552222222223,
+    "regret_per_1k": 6962.320555555554,
+    "rejections": [
+     {
+      "day": 118,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     }
+    ],
+    "releases_rejected": 1,
+    "retrains": 23,
+    "saving_vs_always_buy_per_1k": 4744.037916666667,
+    "searches_served_broken": 1742,
+    "seed": 303,
+    "silent_detect_days_max": 1,
+    "training_cost": 153.59399999999997
+   }
+  ],
+  "minus_eval_gate": [
+   {
+    "advice_accuracy": 0.6941825144321437,
+    "assistant_bad_blocked": 0,
+    "assistant_bad_shipped": 3,
+    "assistant_good_blocked": 0,
+    "assistant_wrong_per_10k": 115.0,
+    "compute_cost": 10826.95,
+    "design": "minus_eval_gate",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.035236111111111114,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 837
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 851
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 6793.74037037037,
+    "regret_per_1k": 7029.8825,
+    "rejections": [
+     {
+      "day": 118,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     }
+    ],
+    "releases_rejected": 1,
+    "retrains": 25,
+    "saving_vs_always_buy_per_1k": 4607.012222222222,
+    "searches_served_broken": 1688,
+    "seed": 301,
+    "silent_detect_days_max": 1,
+    "training_cost": 166.94999999999996
+   },
+   {
+    "advice_accuracy": 0.6969849680354777,
+    "assistant_bad_blocked": 0,
+    "assistant_bad_shipped": 3,
+    "assistant_good_blocked": 0,
+    "assistant_wrong_per_10k": 115.0,
+    "compute_cost": 10826.95,
+    "design": "minus_eval_gate",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.035388888888888886,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 897
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 867
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 6290.84574074074,
+    "regret_per_1k": 6262.045763888888,
+    "rejections": [
+     {
+      "day": 118,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     }
+    ],
+    "releases_rejected": 1,
+    "retrains": 25,
+    "saving_vs_always_buy_per_1k": 4297.891111111111,
+    "searches_served_broken": 1764,
+    "seed": 302,
+    "silent_detect_days_max": 1,
+    "training_cost": 166.94999999999996
+   },
+   {
+    "advice_accuracy": 0.6974006512780612,
+    "assistant_bad_blocked": 0,
+    "assistant_bad_shipped": 3,
+    "assistant_good_blocked": 0,
+    "assistant_wrong_per_10k": 115.0,
+    "compute_cost": 10826.95,
+    "design": "minus_eval_gate",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.036083333333333335,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 829
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 913
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 7056.157962962963,
+    "regret_per_1k": 6890.94,
+    "rejections": [
+     {
+      "day": 118,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     }
+    ],
+    "releases_rejected": 1,
+    "retrains": 25,
+    "saving_vs_always_buy_per_1k": 4815.418472222222,
+    "searches_served_broken": 1742,
+    "seed": 303,
+    "silent_detect_days_max": 1,
+    "training_cost": 166.94999999999996
+   }
+  ],
+  "minus_freshness_slo": [
+   {
+    "advice_accuracy": 0.6937978232305844,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 1,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10826.95,
+    "design": "minus_freshness_slo",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.011659722222222222,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 3,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 2586
+     },
+     "feed_outage:1": {
+      "detected_after_days": 1,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 809
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 837
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 851
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 6793.776481481482,
+    "regret_per_1k": 7020.496388888889,
+    "rejections": [
+     {
+      "day": 118,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     }
+    ],
+    "releases_rejected": 1,
+    "retrains": 25,
+    "saving_vs_always_buy_per_1k": 4616.398333333333,
+    "searches_served_broken": 5083,
+    "seed": 301,
+    "silent_detect_days_max": 1,
+    "training_cost": 166.94999999999996
+   },
+   {
+    "advice_accuracy": 0.6973875640457967,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 0,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10826.95,
+    "design": "minus_freshness_slo",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.0119375,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 3,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 2543
+     },
+     "feed_outage:1": {
+      "detected_after_days": 1,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 834
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 897
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 867
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 6269.831296296296,
+    "regret_per_1k": 6244.732291666666,
+    "rejections": [
+     {
+      "day": 118,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     }
+    ],
+    "releases_rejected": 1,
+    "retrains": 25,
+    "saving_vs_always_buy_per_1k": 4315.204583333333,
+    "searches_served_broken": 5141,
+    "seed": 302,
+    "silent_detect_days_max": 1,
+    "training_cost": 166.94999999999996
+   },
+   {
+    "advice_accuracy": 0.6973007938014583,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 1,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10826.95,
+    "design": "minus_freshness_slo",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.0123125,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 3,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 2545
+     },
+     "feed_outage:1": {
+      "detected_after_days": 1,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 878
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 829
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 913
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 7026.096666666666,
+    "regret_per_1k": 6868.702083333334,
+    "rejections": [
+     {
+      "day": 118,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     }
+    ],
+    "releases_rejected": 1,
+    "retrains": 25,
+    "saving_vs_always_buy_per_1k": 4837.656388888889,
+    "searches_served_broken": 5165,
+    "seed": 303,
+    "silent_detect_days_max": 1,
+    "training_cost": 166.94999999999996
+   }
+  ],
+  "minus_pit": [
+   {
+    "advice_accuracy": 0.6942760894289046,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 1,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10826.95,
+    "design": "minus_pit",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.035236111111111114,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 837
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 851
+     }
+    },
+    "leak": {
+     "offline_auc": 0.9995857098070347,
+     "online_auc": 0.5227617654496749,
+     "trained_day": 62
+    },
+    "leak_offline_auc": 0.9995857098070347,
+    "leak_online_auc": 0.5227617654496749,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 6793.74037037037,
+    "regret_per_1k": 7042.652847222222,
+    "rejections": [
+     {
+      "day": 62,
+      "feature": "price_ref_7d",
+      "leaky": true,
+      "mismatch": 0.975
+     },
+     {
+      "day": 118,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     }
+    ],
+    "releases_rejected": 2,
+    "retrains": 25,
+    "saving_vs_always_buy_per_1k": 4594.241875000001,
+    "searches_served_broken": 1688,
+    "seed": 301,
+    "silent_detect_days_max": 1,
+    "training_cost": 166.94999999999996
+   },
+   {
+    "advice_accuracy": 0.697352128088464,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 0,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10826.95,
+    "design": "minus_pit",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.035388888888888886,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 897
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 867
+     }
+    },
+    "leak": {
+     "offline_auc": 0.9994227205647013,
+     "online_auc": 0.5042114259229761,
+     "trained_day": 62
+    },
+    "leak_offline_auc": 0.9994227205647013,
+    "leak_online_auc": 0.5042114259229761,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 6290.84574074074,
+    "regret_per_1k": 6254.32111111111,
+    "rejections": [
+     {
+      "day": 62,
+      "feature": "price_ref_7d",
+      "leaky": true,
+      "mismatch": 0.92
+     },
+     {
+      "day": 118,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     }
+    ],
+    "releases_rejected": 2,
+    "retrains": 25,
+    "saving_vs_always_buy_per_1k": 4305.615763888888,
+    "searches_served_broken": 1764,
+    "seed": 302,
+    "silent_detect_days_max": 1,
+    "training_cost": 166.94999999999996
+   },
+   {
+    "advice_accuracy": 0.6976383965879945,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 1,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10826.95,
+    "design": "minus_pit",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.036083333333333335,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 829
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 913
+     }
+    },
+    "leak": {
+     "offline_auc": 0.9998177832407965,
+     "online_auc": 0.5115644878293788,
+     "trained_day": 62
+    },
+    "leak_offline_auc": 0.9998177832407965,
+    "leak_online_auc": 0.5115644878293788,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 7056.157962962963,
+    "regret_per_1k": 6887.444166666666,
+    "rejections": [
+     {
+      "day": 62,
+      "feature": "price_ref_7d",
+      "leaky": true,
+      "mismatch": 0.943
+     },
+     {
+      "day": 118,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     }
+    ],
+    "releases_rejected": 2,
+    "retrains": 25,
+    "saving_vs_always_buy_per_1k": 4818.914305555555,
+    "searches_served_broken": 1742,
+    "seed": 303,
+    "silent_detect_days_max": 1,
+    "training_cost": 166.94999999999996
+   }
+  ],
+  "minus_pit_and_canary": [
+   {
+    "advice_accuracy": 0.6838676705584268,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 1,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10826.95,
+    "design": "minus_pit_and_canary",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.035236111111111114,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 837
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 851
+     }
+    },
+    "leak": {
+     "offline_auc": 0.9995857098070347,
+     "online_auc": 0.5227617654496749,
+     "rolled_back_day": 72,
+     "shipped_day": 63,
+     "trained_day": 62
+    },
+    "leak_offline_auc": 0.9995857098070347,
+    "leak_online_auc": 0.5227617654496749,
+    "leaky_model_served_days": 9,
+    "regret_after_drift_per_1k": 6770.261851851852,
+    "regret_per_1k": 7770.127847222223,
+    "rejections": [],
+    "releases_rejected": 0,
+    "retrains": 25,
+    "saving_vs_always_buy_per_1k": 3866.7668749999993,
+    "searches_served_broken": 1688,
+    "seed": 301,
+    "silent_detect_days_max": 1,
+    "training_cost": 166.94999999999996
+   },
+   {
+    "advice_accuracy": 0.6870428497379485,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 0,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10826.95,
+    "design": "minus_pit_and_canary",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.035388888888888886,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 897
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 867
+     }
+    },
+    "leak": {
+     "offline_auc": 0.9994227205647013,
+     "online_auc": 0.5042114259229761,
+     "rolled_back_day": 72,
+     "shipped_day": 63,
+     "trained_day": 62
+    },
+    "leak_offline_auc": 0.9994227205647013,
+    "leak_online_auc": 0.5042114259229761,
+    "leaky_model_served_days": 9,
+    "regret_after_drift_per_1k": 6238.603333333333,
+    "regret_per_1k": 6923.613333333334,
+    "rejections": [],
+    "releases_rejected": 0,
+    "retrains": 25,
+    "saving_vs_always_buy_per_1k": 3636.3235416666666,
+    "searches_served_broken": 1764,
+    "seed": 302,
+    "silent_detect_days_max": 1,
+    "training_cost": 166.94999999999996
+   },
+   {
+    "advice_accuracy": 0.6843390680383851,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 1,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10813.594,
+    "design": "minus_pit_and_canary",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.036083333333333335,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 829
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 913
+     }
+    },
+    "leak": {
+     "offline_auc": 0.9998177832407965,
+     "online_auc": 0.5115644878293788,
+     "rolled_back_day": 72,
+     "shipped_day": 63,
+     "trained_day": 62
+    },
+    "leak_offline_auc": 0.9998177832407965,
+    "leak_online_auc": 0.5115644878293788,
+    "leaky_model_served_days": 9,
+    "regret_after_drift_per_1k": 7128.262962962962,
+    "regret_per_1k": 7681.683819444445,
+    "rejections": [],
+    "releases_rejected": 0,
+    "retrains": 23,
+    "saving_vs_always_buy_per_1k": 4024.6746527777777,
+    "searches_served_broken": 1742,
+    "seed": 303,
+    "silent_detect_days_max": 1,
+    "training_cost": 153.59399999999997
+   }
+  ],
+  "minus_skew_check": [
+   {
+    "advice_accuracy": 0.687870274883539,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 1,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10826.95,
+    "design": "minus_skew_check",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.02357638888888889,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 9,
+      "kind": "schema_rename",
+      "repaired_after_days": 10,
+      "searches_served_broken": 8565
+     },
+     "unit_change:0": {
+      "detected_after_days": 9,
+      "kind": "unit_change",
+      "repaired_after_days": 10,
+      "searches_served_broken": 8559
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 7692.652777777777,
+    "regret_per_1k": 7442.122083333334,
+    "rejections": [
+     {
+      "day": 97,
+      "feature": "price_lag_7d",
+      "leaky": false,
+      "mismatch": 1.0
+     },
+     {
+      "day": 118,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     },
+     {
+      "day": 125,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     }
+    ],
+    "releases_rejected": 3,
+    "retrains": 25,
+    "saving_vs_always_buy_per_1k": 4194.772638888889,
+    "searches_served_broken": 17124,
+    "seed": 301,
+    "silent_detect_days_max": 9,
+    "training_cost": 166.94999999999996
+   },
+   {
+    "advice_accuracy": 0.6930943017856254,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 0,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10826.95,
+    "design": "minus_skew_check",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.02345138888888889,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 9,
+      "kind": "schema_rename",
+      "repaired_after_days": 10,
+      "searches_served_broken": 8626
+     },
+     "unit_change:0": {
+      "detected_after_days": 9,
+      "kind": "unit_change",
+      "repaired_after_days": 10,
+      "searches_served_broken": 8556
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 6782.28148148148,
+    "regret_per_1k": 6489.047152777777,
+    "rejections": [
+     {
+      "day": 97,
+      "feature": "price_lag_7d",
+      "leaky": false,
+      "mismatch": 1.0
+     },
+     {
+      "day": 118,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     },
+     {
+      "day": 125,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     }
+    ],
+    "releases_rejected": 3,
+    "retrains": 25,
+    "saving_vs_always_buy_per_1k": 4070.889722222222,
+    "searches_served_broken": 17182,
+    "seed": 302,
+    "silent_detect_days_max": 9,
+    "training_cost": 166.94999999999996
+   },
+   {
+    "advice_accuracy": 0.6910091978061845,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 1,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10826.95,
+    "design": "minus_skew_check",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.023770833333333335,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 9,
+      "kind": "schema_rename",
+      "repaired_after_days": 10,
+      "searches_served_broken": 8562
+     },
+     "unit_change:0": {
+      "detected_after_days": 9,
+      "kind": "unit_change",
+      "repaired_after_days": 10,
+      "searches_served_broken": 8628
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 7755.462592592594,
+    "regret_per_1k": 7252.012222222222,
+    "rejections": [
+     {
+      "day": 97,
+      "feature": "price_lag_7d",
+      "leaky": false,
+      "mismatch": 1.0
+     },
+     {
+      "day": 118,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     },
+     {
+      "day": 125,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     }
+    ],
+    "releases_rejected": 3,
+    "retrains": 25,
+    "saving_vs_always_buy_per_1k": 4454.34625,
+    "searches_served_broken": 17190,
+    "seed": 303,
+    "silent_detect_days_max": 9,
+    "training_cost": 166.94999999999996
+   }
+  ],
+  "minus_spot": [
+   {
+    "advice_accuracy": 0.6941825144321437,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 1,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 11125.0,
+    "design": "minus_spot",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.035236111111111114,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 837
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 851
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 6793.74037037037,
+    "regret_per_1k": 7029.8825,
+    "rejections": [
+     {
+      "day": 118,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     }
+    ],
+    "releases_rejected": 1,
+    "retrains": 25,
+    "saving_vs_always_buy_per_1k": 4607.012222222222,
+    "searches_served_broken": 1688,
+    "seed": 301,
+    "silent_detect_days_max": 1,
+    "training_cost": 465.0000000000002
+   },
+   {
+    "advice_accuracy": 0.6969849680354777,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 0,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 11125.0,
+    "design": "minus_spot",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.035388888888888886,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 897
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 867
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 6290.84574074074,
+    "regret_per_1k": 6262.045763888888,
+    "rejections": [
+     {
+      "day": 118,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     }
+    ],
+    "releases_rejected": 1,
+    "retrains": 25,
+    "saving_vs_always_buy_per_1k": 4297.891111111111,
+    "searches_served_broken": 1764,
+    "seed": 302,
+    "silent_detect_days_max": 1,
+    "training_cost": 465.0000000000002
+   },
+   {
+    "advice_accuracy": 0.6974006512780612,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 1,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 11125.0,
+    "design": "minus_spot",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.036083333333333335,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 829
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 913
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 7056.157962962963,
+    "regret_per_1k": 6890.94,
+    "rejections": [
+     {
+      "day": 118,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     }
+    ],
+    "releases_rejected": 1,
+    "retrains": 25,
+    "saving_vs_always_buy_per_1k": 4815.418472222222,
+    "searches_served_broken": 1742,
+    "seed": 303,
+    "silent_detect_days_max": 1,
+    "training_cost": 465.0000000000002
+   }
+  ],
+  "monthly_retrain": [
+   {
+    "advice_accuracy": 0.6870420223716223,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 1,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10713.424,
+    "design": "monthly_retrain",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.035236111111111114,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 837
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 851
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 7274.883703703704,
+    "regret_per_1k": 7331.086666666666,
+    "rejections": [],
+    "releases_rejected": 0,
+    "retrains": 8,
+    "saving_vs_always_buy_per_1k": 4305.808055555555,
+    "searches_served_broken": 1688,
+    "seed": 301,
+    "silent_detect_days_max": 1,
+    "training_cost": 53.42399999999999
+   },
+   {
+    "advice_accuracy": 0.6897785520935322,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 0,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10713.424,
+    "design": "monthly_retrain",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.035388888888888886,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 897
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 867
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 6575.430185185185,
+    "regret_per_1k": 6555.86986111111,
+    "rejections": [],
+    "releases_rejected": 0,
+    "retrains": 8,
+    "saving_vs_always_buy_per_1k": 4004.067013888889,
+    "searches_served_broken": 1764,
+    "seed": 302,
+    "silent_detect_days_max": 1,
+    "training_cost": 53.42399999999999
+   },
+   {
+    "advice_accuracy": 0.6890867698337224,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 1,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10713.424,
+    "design": "monthly_retrain",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.036083333333333335,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 829
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 913
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 7384.130185185185,
+    "regret_per_1k": 7276.5663888888885,
+    "rejections": [],
+    "releases_rejected": 0,
+    "retrains": 8,
+    "saving_vs_always_buy_per_1k": 4429.792083333334,
+    "searches_served_broken": 1742,
+    "seed": 303,
+    "silent_detect_days_max": 1,
+    "training_cost": 53.42399999999999
+   }
+  ],
+  "platform": [
+   {
+    "advice_accuracy": 0.6941825144321437,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 1,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10826.95,
+    "design": "platform",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.035236111111111114,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 837
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 851
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 6793.74037037037,
+    "regret_per_1k": 7029.8825,
+    "rejections": [
+     {
+      "day": 118,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     }
+    ],
+    "releases_rejected": 1,
+    "retrains": 25,
+    "saving_vs_always_buy_per_1k": 4607.012222222222,
+    "searches_served_broken": 1688,
+    "seed": 301,
+    "silent_detect_days_max": 1,
+    "training_cost": 166.94999999999996
+   },
+   {
+    "advice_accuracy": 0.6969849680354777,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 0,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10826.95,
+    "design": "platform",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.035388888888888886,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 897
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 867
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 6290.84574074074,
+    "regret_per_1k": 6262.045763888888,
+    "rejections": [
+     {
+      "day": 118,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     }
+    ],
+    "releases_rejected": 1,
+    "retrains": 25,
+    "saving_vs_always_buy_per_1k": 4297.891111111111,
+    "searches_served_broken": 1764,
+    "seed": 302,
+    "silent_detect_days_max": 1,
+    "training_cost": 166.94999999999996
+   },
+   {
+    "advice_accuracy": 0.6974006512780612,
+    "assistant_bad_blocked": 3,
+    "assistant_bad_shipped": 0,
+    "assistant_good_blocked": 1,
+    "assistant_wrong_per_10k": 80.0,
+    "compute_cost": 10826.95,
+    "design": "platform",
+    "drift_alarms": 2,
+    "drift_detected_after_days": 2,
+    "fallback_share": 0.036083333333333335,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 0
+     },
+     "feed_outage:1": {
+      "detected_after_days": 0,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 0
+     },
+     "schema_rename:0": {
+      "detected_after_days": 1,
+      "kind": "schema_rename",
+      "repaired_after_days": 2,
+      "searches_served_broken": 829
+     },
+     "unit_change:0": {
+      "detected_after_days": 1,
+      "kind": "unit_change",
+      "repaired_after_days": 2,
+      "searches_served_broken": 913
+     }
+    },
+    "leak": {},
+    "leak_offline_auc": null,
+    "leak_online_auc": null,
+    "leaky_model_served_days": 0,
+    "regret_after_drift_per_1k": 7056.157962962963,
+    "regret_per_1k": 6890.94,
+    "rejections": [
+     {
+      "day": 118,
+      "feature": "price_now",
+      "leaky": false,
+      "mismatch": 1.0
+     }
+    ],
+    "releases_rejected": 1,
+    "retrains": 25,
+    "saving_vs_always_buy_per_1k": 4815.418472222222,
+    "searches_served_broken": 1742,
+    "seed": 303,
+    "silent_detect_days_max": 1,
+    "training_cost": 166.94999999999996
+   }
+  ],
+  "team_owned": [
+   {
+    "advice_accuracy": 0.6775625,
+    "assistant_bad_blocked": 0,
+    "assistant_bad_shipped": 3,
+    "assistant_good_blocked": 0,
+    "assistant_wrong_per_10k": 115.0,
+    "compute_cost": 10771.6,
+    "design": "team_owned",
+    "drift_alarms": 0,
+    "drift_detected_after_days": null,
+    "fallback_share": 0.0,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 3,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 2586
+     },
+     "feed_outage:1": {
+      "detected_after_days": 1,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 809
+     },
+     "schema_rename:0": {
+      "detected_after_days": 9,
+      "kind": "schema_rename",
+      "repaired_after_days": 10,
+      "searches_served_broken": 8565
+     },
+     "unit_change:0": {
+      "detected_after_days": 9,
+      "kind": "unit_change",
+      "repaired_after_days": 10,
+      "searches_served_broken": 8559
+     }
+    },
+    "leak": {
+     "offline_auc": 0.999488333909347,
+     "online_auc": 0.5329738731489979,
+     "rolled_back_day": 93,
+     "shipped_day": 84,
+     "trained_day": 83
+    },
+    "leak_offline_auc": 0.999488333909347,
+    "leak_online_auc": 0.5329738731489979,
+    "leaky_model_served_days": 9,
+    "regret_after_drift_per_1k": 7812.1746296296305,
+    "regret_per_1k": 8213.621597222222,
+    "rejections": [],
+    "releases_rejected": 0,
+    "retrains": 6,
+    "saving_vs_always_buy_per_1k": 3423.2731249999997,
+    "searches_served_broken": 20519,
+    "seed": 301,
+    "silent_detect_days_max": 9,
+    "training_cost": 111.6
+   },
+   {
+    "advice_accuracy": 0.6781180555555556,
+    "assistant_bad_blocked": 0,
+    "assistant_bad_shipped": 3,
+    "assistant_good_blocked": 0,
+    "assistant_wrong_per_10k": 115.0,
+    "compute_cost": 10771.6,
+    "design": "team_owned",
+    "drift_alarms": 0,
+    "drift_detected_after_days": null,
+    "fallback_share": 0.0,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 3,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 2543
+     },
+     "feed_outage:1": {
+      "detected_after_days": 1,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 834
+     },
+     "schema_rename:0": {
+      "detected_after_days": 9,
+      "kind": "schema_rename",
+      "repaired_after_days": 10,
+      "searches_served_broken": 8626
+     },
+     "unit_change:0": {
+      "detected_after_days": 9,
+      "kind": "unit_change",
+      "repaired_after_days": 10,
+      "searches_served_broken": 8556
+     }
+    },
+    "leak": {
+     "offline_auc": 0.9994240011987663,
+     "online_auc": 0.5299782587251802,
+     "rolled_back_day": 93,
+     "shipped_day": 84,
+     "trained_day": 83
+    },
+    "leak_offline_auc": 0.9994240011987663,
+    "leak_online_auc": 0.5299782587251802,
+    "leaky_model_served_days": 9,
+    "regret_after_drift_per_1k": 7071.868518518519,
+    "regret_per_1k": 7297.736180555556,
+    "rejections": [],
+    "releases_rejected": 0,
+    "retrains": 6,
+    "saving_vs_always_buy_per_1k": 3262.2006944444443,
+    "searches_served_broken": 20559,
+    "seed": 302,
+    "silent_detect_days_max": 9,
+    "training_cost": 111.6
+   },
+   {
+    "advice_accuracy": 0.6784305555555555,
+    "assistant_bad_blocked": 0,
+    "assistant_bad_shipped": 3,
+    "assistant_good_blocked": 0,
+    "assistant_wrong_per_10k": 115.0,
+    "compute_cost": 10771.6,
+    "design": "team_owned",
+    "drift_alarms": 0,
+    "drift_detected_after_days": null,
+    "fallback_share": 0.0,
+    "incidents": {
+     "feed_outage:0": {
+      "detected_after_days": 3,
+      "kind": "feed_outage",
+      "repaired_after_days": 3,
+      "searches_served_broken": 2545
+     },
+     "feed_outage:1": {
+      "detected_after_days": 1,
+      "kind": "feed_outage",
+      "repaired_after_days": 1,
+      "searches_served_broken": 878
+     },
+     "schema_rename:0": {
+      "detected_after_days": 9,
+      "kind": "schema_rename",
+      "repaired_after_days": 10,
+      "searches_served_broken": 8562
+     },
+     "unit_change:0": {
+      "detected_after_days": 9,
+      "kind": "unit_change",
+      "repaired_after_days": 10,
+      "searches_served_broken": 8628
+     }
+    },
+    "leak": {
+     "offline_auc": 0.9994939844927235,
+     "online_auc": 0.5393704859525822,
+     "rolled_back_day": 93,
+     "shipped_day": 84,
+     "trained_day": 83
+    },
+    "leak_offline_auc": 0.9994939844927235,
+    "leak_online_auc": 0.5393704859525822,
+    "leaky_model_served_days": 9,
+    "regret_after_drift_per_1k": 7948.958518518519,
+    "regret_per_1k": 8187.590347222222,
+    "rejections": [],
+    "releases_rejected": 0,
+    "retrains": 6,
+    "saving_vs_always_buy_per_1k": 3518.7681249999996,
+    "searches_served_broken": 20613,
+    "seed": 303,
+    "silent_detect_days_max": 9,
+    "training_cost": 111.6
+   }
+  ]
+ },
+ "result_hash": "bff6a976be49bac2",
+ "seeds": [
+  301,
+  302,
+  303
+ ],
+ "split": "heldout",
+ "summary": {
+  "minus_canary": {
+   "assistant_bad_shipped": 0.0,
+   "assistant_good_blocked": 0.667,
+   "assistant_wrong_per_10k": 80.0,
+   "compute_cost": 10822.498,
+   "drift_alarms": 2.0,
+   "fallback_share": 0.036,
+   "leak_offline_auc": null,
+   "leak_online_auc": null,
+   "leaky_model_served_days": 0.0,
+   "regret_after_drift_per_1k": 6712.376,
+   "regret_per_1k": 6727.171,
+   "releases_rejected": 0.0,
+   "retrains": 24.333,
+   "saving_vs_always_buy_per_1k": 4573.893,
+   "searches_served_broken": 1731.333,
+   "silent_detect_days_max": 1.0,
+   "training_cost": 162.498
+  },
+  "minus_drift_retrain": {
+   "assistant_bad_shipped": 0.0,
+   "assistant_good_blocked": 0.667,
+   "assistant_wrong_per_10k": 80.0,
+   "compute_cost": 10813.594,
+   "drift_alarms": 0.0,
+   "fallback_share": 0.036,
+   "leak_offline_auc": null,
+   "leak_online_auc": null,
+   "leaky_model_served_days": 0.0,
+   "regret_after_drift_per_1k": 6986.688,
+   "regret_per_1k": 6834.673,
+   "releases_rejected": 1.0,
+   "retrains": 23.0,
+   "saving_vs_always_buy_per_1k": 4466.391,
+   "searches_served_broken": 1731.333,
+   "silent_detect_days_max": 1.0,
+   "training_cost": 153.594
+  },
+  "minus_eval_gate": {
+   "assistant_bad_shipped": 3.0,
+   "assistant_good_blocked": 0.0,
+   "assistant_wrong_per_10k": 115.0,
+   "compute_cost": 10826.95,
+   "drift_alarms": 2.0,
+   "fallback_share": 0.036,
+   "leak_offline_auc": null,
+   "leak_online_auc": null,
+   "leaky_model_served_days": 0.0,
+   "regret_after_drift_per_1k": 6713.581,
+   "regret_per_1k": 6727.623,
+   "releases_rejected": 1.0,
+   "retrains": 25.0,
+   "saving_vs_always_buy_per_1k": 4573.441,
+   "searches_served_broken": 1731.333,
+   "silent_detect_days_max": 1.0,
+   "training_cost": 166.95
+  },
+  "minus_freshness_slo": {
+   "assistant_bad_shipped": 0.0,
+   "assistant_good_blocked": 0.667,
+   "assistant_wrong_per_10k": 80.0,
+   "compute_cost": 10826.95,
+   "drift_alarms": 2.0,
+   "fallback_share": 0.012,
+   "leak_offline_auc": null,
+   "leak_online_auc": null,
+   "leaky_model_served_days": 0.0,
+   "regret_after_drift_per_1k": 6696.568,
+   "regret_per_1k": 6711.31,
+   "releases_rejected": 1.0,
+   "retrains": 25.0,
+   "saving_vs_always_buy_per_1k": 4589.753,
+   "searches_served_broken": 5129.667,
+   "silent_detect_days_max": 1.0,
+   "training_cost": 166.95
+  },
+  "minus_pit": {
+   "assistant_bad_shipped": 0.0,
+   "assistant_good_blocked": 0.667,
+   "assistant_wrong_per_10k": 80.0,
+   "compute_cost": 10826.95,
+   "drift_alarms": 2.0,
+   "fallback_share": 0.036,
+   "leak_offline_auc": 1.0,
+   "leak_online_auc": 0.513,
+   "leaky_model_served_days": 0.0,
+   "regret_after_drift_per_1k": 6713.581,
+   "regret_per_1k": 6728.139,
+   "releases_rejected": 2.0,
+   "retrains": 25.0,
+   "saving_vs_always_buy_per_1k": 4572.924,
+   "searches_served_broken": 1731.333,
+   "silent_detect_days_max": 1.0,
+   "training_cost": 166.95
+  },
+  "minus_pit_and_canary": {
+   "assistant_bad_shipped": 0.0,
+   "assistant_good_blocked": 0.667,
+   "assistant_wrong_per_10k": 80.0,
+   "compute_cost": 10822.498,
+   "drift_alarms": 2.0,
+   "fallback_share": 0.036,
+   "leak_offline_auc": 1.0,
+   "leak_online_auc": 0.513,
+   "leaky_model_served_days": 9.0,
+   "regret_after_drift_per_1k": 6712.376,
+   "regret_per_1k": 7458.475,
+   "releases_rejected": 0.0,
+   "retrains": 24.333,
+   "saving_vs_always_buy_per_1k": 3842.588,
+   "searches_served_broken": 1731.333,
+   "silent_detect_days_max": 1.0,
+   "training_cost": 162.498
+  },
+  "minus_skew_check": {
+   "assistant_bad_shipped": 0.0,
+   "assistant_good_blocked": 0.667,
+   "assistant_wrong_per_10k": 80.0,
+   "compute_cost": 10826.95,
+   "drift_alarms": 2.0,
+   "fallback_share": 0.024,
+   "leak_offline_auc": null,
+   "leak_online_auc": null,
+   "leaky_model_served_days": 0.0,
+   "regret_after_drift_per_1k": 7410.132,
+   "regret_per_1k": 7061.06,
+   "releases_rejected": 3.0,
+   "retrains": 25.0,
+   "saving_vs_always_buy_per_1k": 4240.003,
+   "searches_served_broken": 17165.333,
+   "silent_detect_days_max": 9.0,
+   "training_cost": 166.95
+  },
+  "minus_spot": {
+   "assistant_bad_shipped": 0.0,
+   "assistant_good_blocked": 0.667,
+   "assistant_wrong_per_10k": 80.0,
+   "compute_cost": 11125.0,
+   "drift_alarms": 2.0,
+   "fallback_share": 0.036,
+   "leak_offline_auc": null,
+   "leak_online_auc": null,
+   "leaky_model_served_days": 0.0,
+   "regret_after_drift_per_1k": 6713.581,
+   "regret_per_1k": 6727.623,
+   "releases_rejected": 1.0,
+   "retrains": 25.0,
+   "saving_vs_always_buy_per_1k": 4573.441,
+   "searches_served_broken": 1731.333,
+   "silent_detect_days_max": 1.0,
+   "training_cost": 465.0
+  },
+  "monthly_retrain": {
+   "assistant_bad_shipped": 0.0,
+   "assistant_good_blocked": 0.667,
+   "assistant_wrong_per_10k": 80.0,
+   "compute_cost": 10713.424,
+   "drift_alarms": 2.0,
+   "fallback_share": 0.036,
+   "leak_offline_auc": null,
+   "leak_online_auc": null,
+   "leaky_model_served_days": 0.0,
+   "regret_after_drift_per_1k": 7078.148,
+   "regret_per_1k": 7054.508,
+   "releases_rejected": 0.0,
+   "retrains": 8.0,
+   "saving_vs_always_buy_per_1k": 4246.556,
+   "searches_served_broken": 1731.333,
+   "silent_detect_days_max": 1.0,
+   "training_cost": 53.424
+  },
+  "platform": {
+   "assistant_bad_shipped": 0.0,
+   "assistant_good_blocked": 0.667,
+   "assistant_wrong_per_10k": 80.0,
+   "compute_cost": 10826.95,
+   "drift_alarms": 2.0,
+   "fallback_share": 0.036,
+   "leak_offline_auc": null,
+   "leak_online_auc": null,
+   "leaky_model_served_days": 0.0,
+   "regret_after_drift_per_1k": 6713.581,
+   "regret_per_1k": 6727.623,
+   "releases_rejected": 1.0,
+   "retrains": 25.0,
+   "saving_vs_always_buy_per_1k": 4573.441,
+   "searches_served_broken": 1731.333,
+   "silent_detect_days_max": 1.0,
+   "training_cost": 166.95
+  },
+  "team_owned": {
+   "assistant_bad_shipped": 3.0,
+   "assistant_good_blocked": 0.0,
+   "assistant_wrong_per_10k": 115.0,
+   "compute_cost": 10771.6,
+   "drift_alarms": 0.0,
+   "fallback_share": 0.0,
+   "leak_offline_auc": 0.999,
+   "leak_online_auc": 0.534,
+   "leaky_model_served_days": 9.0,
+   "regret_after_drift_per_1k": 7611.001,
+   "regret_per_1k": 7899.649,
+   "releases_rejected": 0.0,
+   "retrains": 6.0,
+   "saving_vs_always_buy_per_1k": 3401.414,
+   "searches_served_broken": 20563.667,
+   "silent_detect_days_max": 9.0,
+   "training_cost": 111.6
+  }
+ },
+ "weekly_regret_per_1k": {
+  "minus_drift_retrain": [
+   9818.0,
+   5881.2,
+   5813.9,
+   5558.8,
+   5758.8,
+   5946.3,
+   5942.0,
+   6207.7,
+   7050.3,
+   7823.2,
+   7997.6,
+   7678.4,
+   5779.5,
+   6093.7,
+   7802.5,
+   7983.0,
+   7517.5,
+   7851.8,
+   7179.4,
+   6886.4,
+   6637.6,
+   6033.1,
+   6075.0,
+   6716.5
+  ],
+  "minus_pit_and_canary": [
+   9818.0,
+   5881.2,
+   5813.9,
+   5558.8,
+   5758.8,
+   5946.3,
+   5942.0,
+   19044.8,
+   11764.5,
+   7823.2,
+   7997.6,
+   7678.4,
+   5779.5,
+   6093.7,
+   7691.3,
+   7530.3,
+   6654.4,
+   6760.9,
+   6925.0,
+   7118.0,
+   6598.1,
+   6033.1,
+   6075.0,
+   6716.5
+  ],
+  "monthly_retrain": [
+   9818.0,
+   10012.5,
+   5813.9,
+   5710.9,
+   5914.6,
+   6295.2,
+   5942.0,
+   6220.1,
+   6301.8,
+   6199.1,
+   7997.6,
+   8559.3,
+   7202.0,
+   5926.5,
+   7691.3,
+   7890.3,
+   7241.0,
+   6995.8,
+   6917.5,
+   7491.6,
+   7415.6,
+   7208.1,
+   6075.0,
+   6468.5
+  ],
+  "platform": [
+   9818.0,
+   5881.2,
+   5813.9,
+   5558.8,
+   5758.8,
+   5946.3,
+   5942.0,
+   6207.7,
+   7050.3,
+   7823.2,
+   7997.6,
+   7678.4,
+   5779.5,
+   6093.7,
+   7691.3,
+   7890.3,
+   6182.7,
+   6812.4,
+   6917.5,
+   7195.5,
+   6599.4,
+   6033.1,
+   6075.0,
+   6716.5
+  ],
+  "team_owned": [
+   9818.0,
+   10012.5,
+   5575.5,
+   5710.9,
+   5914.6,
+   6295.2,
+   5942.0,
+   6220.1,
+   6301.8,
+   6199.1,
+   20833.4,
+   11958.5,
+   7278.0,
+   5230.4,
+   7802.5,
+   11290.6,
+   8480.9,
+   7704.3,
+   7179.4,
+   7212.9,
+   7176.2,
+   6911.0,
+   6075.0,
+   6468.5
+  ]
+ }
+}

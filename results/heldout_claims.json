@@ -1,0 +1,167 @@
+{
+ "hash": "bff6a976be49bac2",
+ "claims_sha": "fb3a3370b041a5b9",
+ "claims": [
+  {
+   "id": "platform_beats_team_owned",
+   "text": "The platform's fare advice costs travellers less regret than team-owned ML (95% interval above zero)",
+   "metric": "comparisons.platform_vs_team_owned.ci95.0",
+   "op": ">",
+   "value": 0,
+   "dev": 833.5,
+   "observed": 897.5,
+   "held": true
+  },
+  {
+   "id": "platform_regret_cut",
+   "text": "Regret per search falls by at least 5% against team-owned ML",
+   "metric": "derived.regret_reduction_vs_team_owned",
+   "op": ">=",
+   "value": 0.05,
+   "dev": 0.1515,
+   "observed": 0.1484,
+   "held": true
+  },
+  {
+   "id": "drift_retrain_pays",
+   "text": "Without the drift-triggered retrain, regret rises (95% interval above zero)",
+   "metric": "comparisons.minus_drift_retrain_vs_platform.ci95.0",
+   "op": ">",
+   "value": 0,
+   "dev": 114.7,
+   "observed": 71.4,
+   "held": true
+  },
+  {
+   "id": "weekly_beats_monthly",
+   "text": "Retraining monthly instead of weekly raises regret (95% interval above zero)",
+   "metric": "comparisons.monthly_retrain_vs_platform.ci95.0",
+   "op": ">",
+   "value": 0,
+   "dev": 47.2,
+   "observed": 236.7,
+   "held": true
+  },
+  {
+   "id": "leak_ships_without_both_guards",
+   "text": "With neither point-in-time features nor the parity canary, the leaky model reaches production",
+   "metric": "summary.minus_pit_and_canary.leaky_model_served_days",
+   "op": ">=",
+   "value": 1,
+   "dev": 9,
+   "observed": 9.0,
+   "held": true
+  },
+  {
+   "id": "leak_costs_regret",
+   "text": "That leak raises regret (95% interval above zero)",
+   "metric": "comparisons.minus_pit_and_canary_vs_platform.ci95.0",
+   "op": ">",
+   "value": 0,
+   "dev": 570.7,
+   "observed": 495.2,
+   "held": true
+  },
+  {
+   "id": "pit_alone_stops_leak",
+   "text": "Point-in-time features alone keep the leak out of production",
+   "metric": "summary.minus_canary.leaky_model_served_days",
+   "op": "==",
+   "value": 0,
+   "dev": 0,
+   "observed": 0.0,
+   "held": true
+  },
+  {
+   "id": "canary_alone_stops_leak",
+   "text": "The parity canary alone keeps the leak out of production",
+   "metric": "summary.minus_pit.leaky_model_served_days",
+   "op": "==",
+   "value": 0,
+   "dev": 0,
+   "observed": 0.0,
+   "held": true
+  },
+  {
+   "id": "leak_looks_great_offline",
+   "text": "The leaky model's offline AUC is at least 0.95",
+   "metric": "summary.minus_pit_and_canary.leak_offline_auc",
+   "op": ">=",
+   "value": 0.95,
+   "dev": 0.999,
+   "observed": 1.0,
+   "held": true
+  },
+  {
+   "id": "leak_is_useless_online",
+   "text": "Its AUC on what serving actually sees is at most 0.65",
+   "metric": "summary.minus_pit_and_canary.leak_online_auc",
+   "op": "<=",
+   "value": 0.65,
+   "dev": 0.515,
+   "observed": 0.513,
+   "held": true
+  },
+  {
+   "id": "skew_check_detects_fast",
+   "text": "The skew check finds every silent data incident within a day",
+   "metric": "summary.platform.silent_detect_days_max",
+   "op": "<=",
+   "value": 1,
+   "dev": 1,
+   "observed": 1.0,
+   "held": true
+  },
+  {
+   "id": "skew_check_cuts_broken_searches",
+   "text": "Searches answered from broken inputs fall by at least 80% with the skew check",
+   "metric": "derived.broken_searches_reduction_by_skew_check",
+   "op": ">=",
+   "value": 0.8,
+   "dev": 0.8998,
+   "observed": 0.8991,
+   "held": true
+  },
+  {
+   "id": "freshness_mask_does_not_help_regret",
+   "text": "Honest negative: masking stale fare features does not lower regret (serving them stale is no worse)",
+   "metric": "comparisons.minus_freshness_slo_vs_platform.diff_per_1k",
+   "op": "<=",
+   "value": 0,
+   "dev": -12.1,
+   "observed": -16.3,
+   "held": true
+  },
+  {
+   "id": "gate_ships_no_bad_assistant",
+   "text": "The eval gate lets no bad assistant version into production",
+   "metric": "summary.platform.assistant_bad_shipped",
+   "op": "==",
+   "value": 0,
+   "dev": 0,
+   "observed": 0.0,
+   "held": true
+  },
+  {
+   "id": "gate_rarely_blocks_good",
+   "text": "The gate blocks at most one good assistant version per 26 weeks",
+   "metric": "summary.platform.assistant_good_blocked",
+   "op": "<=",
+   "value": 1,
+   "dev": 0.333,
+   "observed": 0.667,
+   "held": true
+  },
+  {
+   "id": "spot_cuts_training_cost",
+   "text": "Spot training with checkpoints cuts training compute cost by at least 50%",
+   "metric": "derived.training_cost_reduction_by_spot",
+   "op": ">=",
+   "value": 0.5,
+   "dev": 0.641,
+   "observed": 0.641,
+   "held": true
+  }
+ ],
+ "held": 16
+}

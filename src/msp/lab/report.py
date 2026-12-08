@@ -34,6 +34,11 @@ def eur(x: float) -> str:
     return f"€{x:,.0f}"
 
 
+def signed_eur(x: float) -> str:
+    v = round(x)
+    return "€0" if v == 0 else f"{'+' if v > 0 else '−'}€{abs(v):,}"
+
+
 def pct(x: float) -> str:
     return f"{100 * x:.0f}%"
 
@@ -247,8 +252,11 @@ def write(root: Path | str) -> None:
         "leak_cost": f"€{comp['minus_pit_and_canary_vs_platform']['diff_per_1k']:,.0f}",
         "drift_cost": f"€{comp['minus_drift_retrain_vs_platform']['diff_per_1k']:,.0f}",
         "monthly_cost": f"€{comp['monthly_retrain_vs_platform']['diff_per_1k']:,.0f}",
-        "fresh_diff": f"€{comp['minus_freshness_slo_vs_platform']['diff_per_1k']:+,.0f}",
-        "skew_diff": f"€{comp['minus_skew_check_vs_platform']['diff_per_1k']:+,.0f}",
+        "fresh_diff": signed_eur(comp["minus_freshness_slo_vs_platform"]["diff_per_1k"]),
+        "skew_diff_dev": signed_eur(dev["comparisons"]["minus_skew_check_vs_platform"]["diff_per_1k"]),
+        "skew_diff_held": (
+            signed_eur(held["comparisons"]["minus_skew_check_vs_platform"]["diff_per_1k"]) if held else "(not run yet)"
+        ),
         "gate_wrong": f"{p['assistant_wrong_per_10k']:.0f}",
         "nogate_wrong": f"{s['minus_eval_gate']['assistant_wrong_per_10k']:.0f}",
         "bad_shipped_nogate": f"{s['minus_eval_gate']['assistant_bad_shipped']:.0f}",

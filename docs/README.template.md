@@ -74,10 +74,12 @@ $results_table
    Offline AUC $leak_auc_off; on what serving sees, $leak_auc_on. It served for $leak_days days before someone
    noticed and cost $leak_cost per 1k searches over the period. Point-in-time features and the parity canary each
    stop it alone; both are cheap, so the platform keeps both.
-3. **The skew check is about time to detection, not regret.** It found silent incidents in $detect_platform day
-   instead of $detect_manual and cut searches answered from broken inputs by $broken_cut, but its effect on
-   regret is $skew_diff per 1k: the booster routes a missing or scaled field without much harm. The value is that
-   someone knows, not that this model was saved.
+3. **The skew check is insurance whose value depends on which field breaks.** It found silent incidents in
+   $detect_platform day instead of $detect_manual and cut searches answered from broken inputs by $broken_cut.
+   In dev, where the rename and the unit change hit lag features, removing it changed regret by
+   $skew_diff_dev per 1k: the booster routes a missing or scaled lag without much harm. In held-out the unit
+   change hit `price_now`, and removing it changed regret by $skew_diff_held per 1k. Dev showed no effect, so this was not
+   pre-registered; it is reported as observed.
 4. **Honest negative: the freshness fallback does not pay for itself in regret.** Masking stale fare features
    changes regret by $fresh_diff per 1k against serving them a day or two old. Stale fares are still good fares.
    The SLO stays for paging and for contracts where staleness matters more; `fallback: mask | buy_now` is
