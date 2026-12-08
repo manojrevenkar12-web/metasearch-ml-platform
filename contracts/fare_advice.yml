@@ -1,0 +1,12 @@
+# Flights: "buy now or wait a week?" shown next to fare results.
+name: fare_advice
+owner: flights-pricing
+description: Probability that the same flight is cheaper if the traveller waits seven days.
+kind: tabular
+budget_eur_month: 2400
+features: [price_now, price_lag_1d, price_lag_3d, price_lag_7d, vol_7d]
+label: { name: wait_7d_cheaper, delay_days: 7 }
+training: { schedule: "0 3 * * 1", window_weeks: 6, compute: spot }
+serving: { latency_p99_ms: 60, freshness_slo_hours: 12, fallback: mask }
+release: { canary_share: 0.10, parity_check: true }
+monitoring: { rate_shift_max: 0.10, skew_mismatch_max: 0.05 }

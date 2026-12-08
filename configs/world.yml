@@ -1,0 +1,50 @@
+# The simulated travel search engine. Every setting the study depends on lives here, with its unit.
+# Prices, costs and incident timings are assumptions of this simulation, not KAYAK's figures.
+
+fares:
+  routes: 40
+  weeks: 26
+  window_days: 60           # searches happen 1-60 days before departure
+  searches_per_week: 6000
+  base_price: [60, 420]     # GBP, uniform per route
+  curve:                    # price multiplier by days to departure, before drift
+    late_rise: 0.55         # extra price in the last week before departure
+    sweet_spot_day: 32      # cheapest point of the booking window
+    sweet_spot_depth: 0.12  # how much cheaper the sweet spot is than 60 days out
+  ar: 0.82                  # day-to-day persistence of a fare's deviation from its curve
+  noise: 0.06               # daily shock to that deviation
+  wait_days: 7              # "wait" means buying 7 days later
+
+assistant:
+  answers_per_week: 20000
+  base_wrong_price_rate: 0.008   # answers quoting a price or date that inventory does not support
+  eval_sample: 1500
+
+detection:
+  manual_days: 9            # days until a person notices a silent data problem, without platform checks
+  platform_hours: 6         # freshness, skew and drift checks run every 6 hours
+
+# Incidents by split. Days are days of the 26 weeks (0-181). Held-out has a kind dev never had.
+incidents:
+  dev:
+    feed_outage:   [{ start: 40, days: 2 }]                        # online fare feed stops updating
+    schema_rename: [{ start: 75, feature: price_lag_3d }]          # upstream renames a field; online lookups miss it
+    unit_change:   [{ start: 100, feature: price_lag_1d, factor: 100 }]  # a producer starts sending cents, not euros
+    leaky_feature: [{ week: 15 }]                                  # a team adds its own price_ref_7d (sign flipped) to its contract
+    drift:         [{ start: 133, sweet_spot_day: 18, late_rise: 0.85 }]  # airlines move the sweet spot
+    bad_assistant: [{ week: 6, rate: 0.05 }, { week: 21, rate: 0.04 }]
+  heldout:
+    feed_outage:   [{ start: 30, days: 3 }, { start: 150, days: 1 }]
+    schema_rename: [{ start: 95, feature: price_lag_7d }]
+    unit_change:   [{ start: 118, feature: price_now, factor: 100 }]  # a feed starts sending pence
+    leaky_feature: [{ week: 9 }]
+    drift:         [{ start: 105, sweet_spot_day: 14, late_rise: 1.0 }]
+    bad_assistant: [{ week: 4, rate: 0.03 }, { week: 13, rate: 0.06 }, { week: 22, rate: 0.025 }]
+
+cost:
+  train_node_hours_full: 6.0        # a full retrain on 6 weeks of data
+  train_node_hours_incremental: 2.0 # warm-started retrain on the latest week
+  on_demand_per_node_hour: 3.10     # GBP
+  spot_per_node_hour: 1.05          # GBP
+  spot_preemption_rate: 0.12        # share of spot runs that restart from the last checkpoint (half the work again)
+  serving_per_week: 410             # GBP, same for every design

@@ -1,0 +1,7 @@
+# Assistant: the LLM trip planner. The platform gates each new prompt or model on grounded prices.
+name: trip_assistant
+owner: assistant
+description: Trip-planning answers whose quoted prices must match live inventory.
+kind: llm
+budget_eur_month: 6000
+eval: { sample: 1500, max_wrong_price_rate: 0.018, confidence: 0.95 }

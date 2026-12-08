@@ -1,0 +1,41 @@
+# Operating models, compared on the same fares, searches, incidents and random draws.
+team_owned:          # status quo: each team runs its own pipeline and deploys by hand
+  enforce_pit: false
+  freshness_slo: false
+  skew_check: false
+  canary: false
+  drift_retrain: false
+  retrain_every_weeks: 4
+  eval_gate: false
+  spot: false
+platform:            # the shared platform: contracts, point-in-time features, checks, canary, gates, spot training
+  enforce_pit: true
+  freshness_slo: true
+  skew_check: true
+  canary: true
+  drift_retrain: true
+  retrain_every_weeks: 1
+  eval_gate: true
+  spot: true
+ablations:
+  minus_pit:             { enforce_pit: false }
+  minus_freshness_slo:   { freshness_slo: false }
+  minus_skew_check:      { skew_check: false }
+  minus_canary:          { canary: false }
+  minus_drift_retrain:   { drift_retrain: false }
+  minus_eval_gate:       { eval_gate: false }
+  minus_spot:            { spot: false }
+  monthly_retrain:       { retrain_every_weeks: 4 }
+  minus_pit_and_canary:  { enforce_pit: false, canary: false }
+
+policy:
+  training_window_weeks: 6
+  freshness_slo_hours: 12          # online fare features older than this: no advice, default to "buy now"
+  skew_psi_max: 0.25               # online against offline feature distribution
+  canary_share: 0.10               # share of the next day's traffic that the canary parity check reads
+  drift_buckets: [0, 15, 29, 43, 61]   # days-out bands in which the "waiting paid off" rate is watched
+  drift_rate_shift_max: 0.10       # matured week's rate against the training window's, in any band
+  drift_retrain_after_days: 7      # collect this many more days of labels after the alarm, then retrain on post-alarm data
+  label_delay_days: 7
+  fallback: mask                   # inputs known to be stale or wrong: mask them (the model routes missing values) | buy_now
+  eval_gate_max_rate: 0.018        # upper 95% bound on wrong-price answers

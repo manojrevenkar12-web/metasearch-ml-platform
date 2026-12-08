@@ -1,0 +1,8 @@
+.venv
+.git
+results
+docs
+tests
+.pytest_cache
+.ruff_cache
+.hypothesis

@@ -1,0 +1,4 @@
+seeds:
+  dev: [1, 2, 3]
+  heldout: [301, 302, 303]
+bootstrap: 1000

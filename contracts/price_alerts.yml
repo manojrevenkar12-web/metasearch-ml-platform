@@ -1,0 +1,12 @@
+# Alerts: decides which price-watch subscribers get a "prices are likely to rise" email today.
+name: price_alerts
+owner: alerts-crm
+description: Probability that a watched route's fare rises within a week, to rank price-alert emails.
+kind: tabular
+budget_eur_month: 900
+features: [price_now, price_lag_7d, vol_7d]
+label: { name: rise_7d, delay_days: 7 }
+training: { schedule: "0 4 * * 1", window_weeks: 8, compute: spot }
+serving: { latency_p99_ms: 500, freshness_slo_hours: 24, fallback: buy_now }
+release: { canary_share: 0.05, parity_check: true }
+monitoring: { rate_shift_max: 0.12 }
