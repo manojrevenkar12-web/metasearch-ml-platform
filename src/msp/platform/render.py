@@ -142,7 +142,7 @@ def alerts(c: Contract) -> str:
 
 
 def sql(c: Contract) -> str:
-    return HEADER.replace("#", "--").format(name=c.name) + to_trino(feature_sql(c.features)) + "\n"
+    return HEADER.replace("#", "--").format(name=c.name) + to_trino(feature_sql(c.features)) + ";\n"
 
 
 def outputs(cs: list[Contract]) -> dict[str, str]:

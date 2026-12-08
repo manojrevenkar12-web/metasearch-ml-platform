@@ -12,4 +12,4 @@ JOIN fare_snapshots AS f
 GROUP BY
   s.id
 ORDER BY
-  s.id
+  s.id;
